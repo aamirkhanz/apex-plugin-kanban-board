@@ -1,4 +1,4 @@
--- Kanban Board region plug-in (TechRevX, www.techrevx.com)
+-- Kanban Board region plug-in (Aamir Sohail)
 -- render: writes the board container and a JSON block with the settings and the cards, then calls
 --         techrevx.kanban.init (kanban.js).
 -- ajax:   x01 = LIST  returns the cards again (refresh)

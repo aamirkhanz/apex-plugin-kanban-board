@@ -1,5 +1,5 @@
 /*
- * Kanban Board region plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Kanban Board region plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.kanban.init( regionId ) is called by the render procedure. It reads the settings and the cards from
  * #<regionId>_cards and builds the board in #<regionId>_kanban. Dragging uses SortableJS (MIT).

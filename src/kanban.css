@@ -1,4 +1,4 @@
-/* Kanban Board region plug-in (TechRevX, www.techrevx.com) */
+/* Kanban Board region plug-in (Aamir Sohail) */
 .tx-Kanban {
   --tx-kb-bg: var(--ut-component-background-color, #fff);
   --tx-kb-lane-bg: color-mix(in srgb, var(--tx-kb-text) 4.5%, var(--tx-kb-bg));
